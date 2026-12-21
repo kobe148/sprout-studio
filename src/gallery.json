@@ -1,0 +1,214 @@
+[
+  {
+    "title": "手冲咖啡日志",
+    "description": "记录每次手冲的咖啡豆、产地、评分和风味，收藏喜欢的咖啡。",
+    "color": "#795038",
+    "layout": "cards",
+    "fields": [
+      {
+        "id": "bean",
+        "label": "咖啡豆",
+        "type": "text"
+      },
+      {
+        "id": "origin",
+        "label": "产地",
+        "type": "text"
+      },
+      {
+        "id": "rating",
+        "label": "评分（满分10分）",
+        "type": "number"
+      },
+      {
+        "id": "flavor",
+        "label": "风味描述",
+        "type": "textarea"
+      },
+      {
+        "id": "date",
+        "label": "冲煮日期",
+        "type": "date"
+      }
+    ],
+    "seed": [
+      {
+        "bean": "耶加雪菲 水洗",
+        "origin": "埃塞俄比亚 · 耶加雪菲",
+        "rating": "9.2",
+        "flavor": "茉莉花香、柠檬、白桃，口感清爽，尾韵带有淡淡的蜂蜜甜感。",
+        "date": "2026-12-21"
+      },
+      {
+        "bean": "花神 水洗",
+        "origin": "危地马拉 · 安提瓜",
+        "rating": "8.5",
+        "flavor": "牛奶巧克力、烤杏仁、焦糖，醇厚顺滑，酸甜平衡。",
+        "date": "2026-12-19"
+      },
+      {
+        "bean": "草莓糖 日晒",
+        "origin": "哥伦比亚 · 蕙兰",
+        "rating": "8.8",
+        "flavor": "草莓果酱、红葡萄、可可，果香浓郁，冷却后甜感更加突出。",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "title": "旅行记账本",
+    "description": "随手记录旅途中的每笔支出，自动汇总总花销和各分类费用。",
+    "color": "#087F73",
+    "layout": "ledger",
+    "fields": [
+      {
+        "id": "item",
+        "label": "消费项目",
+        "type": "text"
+      },
+      {
+        "id": "amount",
+        "label": "金额（元）",
+        "type": "number"
+      },
+      {
+        "id": "category",
+        "label": "消费分类",
+        "type": "select",
+        "options": ["交通", "住宿", "餐饮", "购物"]
+      },
+      {
+        "id": "date",
+        "label": "消费日期",
+        "type": "date"
+      },
+      {
+        "id": "trip",
+        "label": "旅行名称",
+        "type": "text"
+      },
+      {
+        "id": "note",
+        "label": "备注",
+        "type": "textarea"
+      }
+    ],
+    "seed": [
+      {
+        "item": "上海至杭州高铁",
+        "amount": "73",
+        "category": "交通",
+        "date": "2026-12-18",
+        "trip": "杭州周末游",
+        "note": "二等座"
+      },
+      {
+        "item": "西湖附近民宿",
+        "amount": "368",
+        "category": "住宿",
+        "date": "2026-12-18",
+        "trip": "杭州周末游",
+        "note": "湖景大床房一晚"
+      },
+      {
+        "item": "河坊街晚餐",
+        "amount": "126.5",
+        "category": "餐饮",
+        "date": "2026-12-19",
+        "trip": "杭州周末游",
+        "note": "东坡肉、龙井虾仁"
+      }
+    ]
+  },
+  {
+    "title": "产品迭代看板",
+    "description": "按待办、进行中、已完成跟踪迭代任务，明确优先级和负责人。",
+    "color": "#2563eb",
+    "layout": "board",
+    "fields": [
+      {
+        "id": "task",
+        "label": "迭代任务",
+        "type": "text"
+      },
+      {
+        "id": "status",
+        "label": "任务状态",
+        "type": "select",
+        "options": ["待办", "进行中", "已完成"]
+      },
+      {
+        "id": "priority",
+        "label": "优先级",
+        "type": "select",
+        "options": ["P0 紧急", "P1 高", "P2 中", "P3 低"]
+      },
+      {
+        "id": "owner",
+        "label": "负责人",
+        "type": "text"
+      }
+    ],
+    "seed": [
+      {
+        "task": "新增搜索历史记录",
+        "status": "待办",
+        "priority": "P2 中",
+        "owner": "陈晓"
+      },
+      {
+        "task": "优化首页加载速度",
+        "status": "进行中",
+        "priority": "P1 高",
+        "owner": "林浩"
+      },
+      {
+        "task": "修复登录验证码失效问题",
+        "status": "已完成",
+        "priority": "P0 紧急",
+        "owner": "周敏"
+      }
+    ]
+  },
+  {
+    "title": "每日习惯打卡",
+    "description": "每天打卡阅读、运动和早睡，查看各项习惯的连续坚持天数。",
+    "color": "#168064",
+    "layout": "habit",
+    "fields": [
+      {
+        "id": "habit",
+        "label": "习惯名称",
+        "type": "text"
+      },
+      {
+        "id": "goal",
+        "label": "每日目标",
+        "type": "text"
+      },
+      {
+        "id": "period",
+        "label": "打卡时段",
+        "type": "select",
+        "options": ["早晨", "中午", "下午", "晚上", "睡前", "不限"]
+      }
+    ],
+    "seed": [
+      {
+        "habit": "阅读",
+        "goal": "每天阅读30分钟",
+        "period": "晚上"
+      },
+      {
+        "habit": "运动",
+        "goal": "每天运动30分钟",
+        "period": "早晨"
+      },
+      {
+        "habit": "早睡",
+        "goal": "每晚23点前入睡",
+        "period": "睡前"
+      }
+    ]
+  }
+]
