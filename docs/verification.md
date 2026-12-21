@@ -2,6 +2,16 @@
 
 测试环境为 macOS、Node 22.14、Chrome 和 Playwright。浏览器测试只开一个 worker，关闭自动重试。用例、样本和断言随源码提供。
 
+## 2026-12-21 发布实测
+
+[源码版本 0ac02c1](https://github.com/kobe148/sprout-studio/commit/0ac02c112a59acb93bd8a927ab55c1ebcbd7aada) 对应 [Pages 产物 e1949da](https://github.com/kobe148/sprout-studio/commit/e1949daaceca1f4615e324c795a01e7128e1eec1)。匿名克隆、npm ci 和重新构建通过，dist 与发布目录的 6 个线上文件逐字节一致。
+
+- 本地检查通过 27 项单测、11 项隔离运行时测试和 8 项整站测试。
+- 使用公开 URL 再跑整站的 8 项测试及 1 项真实 Qwen 测试，9 项通过，未自动重试。线上是同一组用例的复验。
+- 从点击到预览 iframe 出现，真实 Qwen 路径单次 19,482 ms，包括网络与模型初始化。测试继续断言标题、字段、录入、续改和刷新后的记录。快速模式的植物应用从点击到标题可见且显示已保存为 58 ms。导入 214 条记录后从点击到渲染全部卡片为 112 ms。三者任务、终点不同，不作等效性能对比。
+
+![公网实测。Qwen 首版的四个字段、继续修改增加的喂食人、刷新后保存的黑豆记录](live-qwen.png)
+
 ## 从干净目录复跑
 
 ```sh
